@@ -6,13 +6,12 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.1.1</version>
+    <version>4.2.0</version>
     <relativePath/>
   </parent>
-
   <groupId>io.adumun.platform</groupId>
   <artifactId>platform-spring</artifactId>
-  <version>0.1.0-alpha.0</version>
+  <version>0.1.0-alpha.1</version>
   <packaging>pom</packaging>
 
   <properties>
@@ -25,6 +24,7 @@
     <module>adumun-spring-test</module>
     <module>adumun-spring-security</module>
     <module>adumun-spring-security-oidc</module>
+    <module>adumun-spring-security-oidc-client</module>
     <module>adumun-spring-observability</module>
     <module>adumun-spring-resilience</module>
     <module>examples/reference-consumer</module>
