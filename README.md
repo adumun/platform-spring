@@ -5,7 +5,7 @@ Reusable Spring implementation modules for ADÜMÜN platform standards.
 ## Runtime baseline
 
 - Java 25 LTS
-- Spring Boot 4.1.1
+- Spring Boot 4.2.0 (candidate; validation required)
 - Spring MVC / Servlet as the default web execution model
 - Maven Wrapper 3.3.4
 - Apache Maven 3.9.11 (wrapper-managed)
