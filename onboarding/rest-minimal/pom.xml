@@ -14,7 +14,7 @@
   <version>0.0.1-SNAPSHOT</version>
   <properties>
     <java.version>25</java.version>
-    <adumun.platform.version>0.1.0-alpha.0</adumun.platform.version>
+    <adumun.platform.version>0.1.0-alpha.1</adumun.platform.version>
   </properties>
   <dependencies>
     <dependency>

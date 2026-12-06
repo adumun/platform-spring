@@ -12,7 +12,7 @@ adumun:
   observability:
     service-name: platform-spring-reference-consumer
     environment: test
-    build-version: 0.1.0-alpha.0
+    build-version: 0.1.0-alpha.1
     tracing:
       export-enabled: false
       sampling-probability: 0.1
